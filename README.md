@@ -4,7 +4,7 @@ https://github.com/user-attachments/assets/a1cb12ec-0009-48a6-83eb-14b519c06405
 
 Modelling and control of a two-wheeled self-balancing robot (MinSeg, Arduino Mega 2560) in MATLAB/Simulink. The best balancing performance was achieved with an **LQR controller combined with a Kalman filter**.
 
-Project for the course *ELEC-E8101 Digital and Optimal Control* at Aalto University, 2024/2025.
+Project for the course *ELEC-E8101 Digital and Optimal Control* at Aalto University, 2025/2026. Thus, no code or results is shared.
 
 ## Overview
 
@@ -58,24 +58,6 @@ The LQR acts on the estimated state:
 ```math
 v_m = -K\hat{x}, \qquad x = \begin{bmatrix} x_w & \dot{x}_w & \theta_b & \dot{\theta}_b \end{bmatrix}^T
 ```
-
-## Getting started
-
-**Requirements**
-
-- MATLAB/Simulink R2021a or newer
-- Control System, Symbolic Math and DSP System Toolboxes
-- MATLAB and Simulink Support Packages for Arduino Hardware
-- Rensselaer Arduino Support Package Library (RASPLib), on the MATLAB path
-
-**Run on the robot**
-
-1. Calibrate the gyroscope and accelerometer with the robot held still, on USB power and without batteries.
-2. Connect the robot over USB and open the controller model in Simulink.
-3. Select *Arduino Mega 2560* as the hardware board and check the COM port.
-4. In the **Hardware** tab, choose **Build, Deploy & Start** to run standalone, or **Monitor & Tune** to run from Simulink.
-
-Avoid spaces and special characters in the project path, as they can make the build fail.
 
 ## Acknowledgements
 
